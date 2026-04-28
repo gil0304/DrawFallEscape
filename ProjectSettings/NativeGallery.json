@@ -1,0 +1,6 @@
+{
+    "AutomatedSetup": true,
+    "PhotoLibraryUsageDescription": "キャラクター画像と敵画像を選択するために写真ライブラリを使用します。",
+    "PhotoLibraryAdditionsUsageDescription": "The app requires access to Photos to save media to it.",
+    "DontAskLimitedPhotosPermissionAutomaticallyOnIos14": true
+}
